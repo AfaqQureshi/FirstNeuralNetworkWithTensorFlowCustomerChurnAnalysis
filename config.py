@@ -1,0 +1,7 @@
+DATA_PATH="data/churn.csv"
+TEST_SIZE=0.2
+RANDOM_STATE=0.42
+BATCH_SIZE=32
+EPOCHS=20
+LEARNING_RATE=0.001
+MODEL_PATH ="saved_models/churn_model.keras"
